@@ -1,0 +1,40 @@
+# Python cache
+__pycache__/
+*__pycache__/
+
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE files
+.vscode/
+.idea/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+checkpoints/
+models/
+
+
+Parsbert\parsbert
+
+*/Dataset
+*.zip
